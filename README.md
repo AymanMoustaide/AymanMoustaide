@@ -10,20 +10,18 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/Ayman-Moustaide"><img src="https://img.shields.io/badge/LinkedIn-101512?style=for-the-badge&logo=linkedin&logoColor=D2FF60" /></a>
-  <a href="https://x.com/MoustaideAyman"><img src="https://img.shields.io/badge/X-101512?style=for-the-badge&logo=x&logoColor=D2FF60" /></a>
-  <a href="https://www.paypal.com/paypalme/AMoustaide"><img src="https://img.shields.io/badge/Support_me-101512?style=for-the-badge&logo=paypal&logoColor=D2FF60" /></a>
+  <a href="https://linkedin.com/in/Ayman-Moustaide"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/ayman.moustaide/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.paypal.com/paypalme/AMoustaide"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" /></a>
 </p>
 
 ---
 
 ### 👋🏼 About me
 
-- 🎬 **Video editor** — Premiere Pro, After Effects, Photoshop
-- 🛠️ **Developer** — I build tools, scripts and apps that speed up editing workflows
-- 🤖 Currently working on **AI-powered editing systems** and Mac utilities
-- 🎯 Goal: make creative work faster and everyday tech simpler
-- 💬 Ask me about **video workflows, automation, Python, React**
+- 🎬 Video editor — Premiere Pro, After Effects, Photoshop
+- 🛠️ Developer — I build tools, scripts and apps that speed up editing workflows
+- 🤖 Currently working on AI-powered editing systems and Mac utilities
 
 ---
 
@@ -41,12 +39,10 @@
 
 ---
 
-### ☕ Support my work
-
+<!-- ===== BUY ME A COFFEE ===== -->
 <p align="center">
-  If my tools save you time, you can support me here 👇<br><br>
   <a href="https://www.paypal.com/paypalme/AMoustaide">
-    <img src="https://img.shields.io/badge/PayPal-Buy_me_a_coffee-D2FF60?style=for-the-badge&logo=paypal&logoColor=101512&labelColor=101512" />
+    <img src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=700&size=26&duration=2500&pause=1000&color=009CDE&center=true&vCenter=true&width=520&lines=%E2%98%95+Buy+me+a+coffee+on+PayPal;Your+support+fuels+new+tools+%F0%9F%9A%80;Click+here+to+say+thanks+%F0%9F%92%99" alt="Buy me a coffee on PayPal" />
   </a>
 </p>
 
