@@ -13,7 +13,6 @@
   <a href="https://linkedin.com/in/Ayman-Moustaide"><img src="https://img.shields.io/badge/LinkedIn-101512?style=for-the-badge&logo=linkedin&logoColor=D2FF60" /></a>
   <a href="https://x.com/MoustaideAyman"><img src="https://img.shields.io/badge/X-101512?style=for-the-badge&logo=x&logoColor=D2FF60" /></a>
   <a href="https://www.paypal.com/paypalme/AMoustaide"><img src="https://img.shields.io/badge/Support_me-101512?style=for-the-badge&logo=paypal&logoColor=D2FF60" /></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=7CCDAC&style=for-the-badge" />
 </p>
 
 ---
@@ -41,7 +40,6 @@
 </p>
 
 ---
-
 
 ### ☕ Support my work
 
